@@ -169,7 +169,7 @@ Academic exercises and software projects being reviewed and prepared for publica
 
 | Project | Technology |
 |---|---|
-| Vehicle Rental Management System | C# / .NET / OOP |
+| [Vehicle Rental Management System](https://github.com/licdamianbenitez/vehicle-rental-management) | C# / .NET / OOP |
 | Veterinary Management System | C# / OOP |
 | Hospital Management System | C# / OOP |
 | File Management System | C# / OOP |
