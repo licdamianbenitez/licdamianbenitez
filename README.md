@@ -165,19 +165,20 @@ Teaching areas:
 
 ## 🚀 Academic Projects | Proyectos académicos
 
-Academic exercises and software projects being reviewed and prepared for publication.
+Nine C# console projects based on object-oriented programming coursework. Each repository includes instructions for running the project.  
+Nueve proyectos de consola en C# basados en ejercicios de programación orientada a objetos. Cada repositorio incluye instrucciones para ejecutar el proyecto.
 
-| Project | Technology |
+| Project / Proyecto | Technology / Tecnología |
 |---|---|
-| [Vehicle Rental Management System](https://github.com/licdamianbenitez/vehicle-rental-management) | C# / .NET / OOP |
-| Veterinary Management System | C# / OOP |
-| Hospital Management System | C# / OOP |
-| File Management System | C# / OOP |
-| Event Management System | C# / UML |
-| Clinic Management System | C# / OOP |
-| School Management System | C# / OOP |
-| Commercial Management System | C# / OOP |
-| Student and Course Management | C# / OOP |
+| [Vehicle Rental Management / Alquiler de Vehículos](https://github.com/licdamianbenitez/vehicle-rental-management) | C# / .NET / OOP |
+| [HappyPet / Gestión Veterinaria](https://github.com/licdamianbenitez/happypet) | C# / .NET / OOP |
+| [Hospital Central / Gestión Hospitalaria](https://github.com/licdamianbenitez/gestion-hospitalaria) | C# / .NET / OOP |
+| [File Manager / Gestor de Archivos](https://github.com/licdamianbenitez/gestor-de-archivos) | C# / .NET / OOP |
+| [Event Management / Gestión de Eventos](https://github.com/licdamianbenitez/gestion-de-eventos) | C# / .NET / UML |
+| [Clínica Sana Salud](https://github.com/licdamianbenitez/clinica-sana-salud) | C# / .NET / OOP |
+| [School Management / Gestión Educativa](https://github.com/licdamianbenitez/gestion-educativa) | C# / .NET / OOP |
+| [Commercial Management / Marroquinería](https://github.com/licdamianbenitez/gestion-marroquineria) | C# / .NET / OOP |
+| [Student and Course Management / Alumnos y Cursos](https://github.com/licdamianbenitez/alumnos-y-cursos) | C# / .NET / OOP |
 
 ### Planned Projects
 
@@ -188,8 +189,6 @@ Academic exercises and software projects being reviewed and prepared for publica
 | Matrix Calculator | Linear Algebra |
 | Number System Converter | Programming |
 | Engineering Math Calculator | Numerical Methods |
-
-Repositories and documentation will be added progressively.
 
 ---
 
